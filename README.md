@@ -126,7 +126,6 @@ npm run dev
 For more detailed information, see:
 - **Backend Details**: [backend/README.md](backend/README.md)  
 - **Frontend Details**: [frontend/README.md](frontend/README.md)
-- **Contributing**: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## 📝 Features In Development
 

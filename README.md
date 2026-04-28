@@ -7,9 +7,6 @@ A full-stack application for aggregating, processing, and visualizing athlete-fo
 PlayerBuzz is a three-tier system that crawls sports data from multiple sources, enriches it with AI/LLM capabilities, and presents it through an intuitive web interface. It combines web scraping, data processing, search indexing, and modern web technologies to deliver actionable sports intelligence.
 
 ## 📋 Setup & Commands
-
-![@file:command.png](@file:command.png)
-
 ## 🏗️ Architecture
 
 ### Backend (TypeScript/Node.js)
